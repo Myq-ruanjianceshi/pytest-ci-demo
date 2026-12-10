@@ -13,7 +13,8 @@ class DivisionByZeroError(ValueError):
 
 def add(a: float, b: float) -> float:
     """Return ``a + b``."""
-    return a + b
+    # Regression injected for the red-build demo: subtraction instead of sum.
+    return a - b
 
 
 def divide(a: float, b: float) -> float:
